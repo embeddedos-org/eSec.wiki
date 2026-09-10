@@ -1,6 +1,6 @@
 # eSec
 
-Security framework for the EmbeddedOS platform â€” reusable security services above the boot chain.
+Security framework for the EmbeddedOS platform — reusable security services above the boot chain.
 
 This wiki is a maintained navigation layer for [embeddedos-org/eSec](https://github.com/embeddedos-org/eSec). Source files on the `master` default branch remain authoritative for code, commands, policies, and release behavior.
 

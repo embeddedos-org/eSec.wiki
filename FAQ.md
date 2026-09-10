@@ -2,7 +2,7 @@
 
 ## What is `eSec`?
 
-Security framework for the EmbeddedOS platform â€” reusable security services above the boot chain.
+Security framework for the EmbeddedOS platform — reusable security services above the boot chain.
 
 ## Which branch does this wiki describe?
 
